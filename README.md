@@ -102,7 +102,6 @@ Department of Computer Science & Engineering (CSE)
 American International University-Bangladesh (AIUB)
 
 ---
+## Contribution
 
-## 📄 License
-
-This project is developed for educational purposes.
+This project was developed as part of a group project.
